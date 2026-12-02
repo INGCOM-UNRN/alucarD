@@ -223,7 +223,7 @@ wheels = [
 
 [[package]]
 name = "generador-examenes"
-version = "5.11.0"
+version = "2027-A.0"
 source = { editable = "." }
 dependencies = [
     { name = "dibu" },
